@@ -1,0 +1,241 @@
+{
+	"info": {
+		"_postman_id": "99e460e1-7efa-4bc2-b065-96e8362d0a3a",
+		"name": "account-transactions-papi",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "15532410"
+	},
+	"item": [
+		{
+			"name": "Transaction by Id",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "name",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "1234",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"emailId\": \"avik39673@gmail.com\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8081/api/transactions/:id",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"transactions",
+						":id"
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Transaction All",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "name",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "1234",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"emailId\": \"avik39673@gmail.com\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8081/api/transactions",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"transactions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Transaction by accountNumber",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "name",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "1234",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"emailId\": \"avik39673@gmail.com\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8081/api/transactions?accountNumber=0000264588",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"transactions"
+					],
+					"query": [
+						{
+							"key": "accountNumber",
+							"value": "0000264588"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Transaction in between postDate",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "name",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "1234",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"emailId\": \"avik39673@gmail.com\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8081/api/transactions?fromPostDate=2021-09-25&toPostDate=2022-10-26",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"transactions"
+					],
+					"query": [
+						{
+							"key": "fromPostDate",
+							"value": "2021-09-25"
+						},
+						{
+							"key": "toPostDate",
+							"value": "2022-10-26"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Transaction Multiple Parameters",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "name",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "1234",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"emailId\": \"avik39673@gmail.com\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8081/api/transactions?fromPostDate=2020-09-25&toPostDate=2022-10-26&accountNumber=0000264588&id=17",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"transactions"
+					],
+					"query": [
+						{
+							"key": "fromPostDate",
+							"value": "2020-09-25"
+						},
+						{
+							"key": "toPostDate",
+							"value": "2022-10-26"
+						},
+						{
+							"key": "accountNumber",
+							"value": "0000264588"
+						},
+						{
+							"key": "id",
+							"value": "17"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
